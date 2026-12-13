@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="2100" viewBox="0 0 1480 2100">
+<rect width="1480" height="2100" fill="#0F1115"/><rect width="1480" height="22" fill="#3498F5"/>
+<g transform="translate(85 95) scale(0.6309148264984227)" fill="#F8F8F1" stroke="#F8F8F1">
+<path d="M148.487 70.9878C144.899 62.6161 137.723 59.0282 129.352 60.2242M170.014 70.9878C173.602 62.6161 180.777 59.0282 189.149 60.2242" fill="none" stroke-width="11" stroke-linecap="round"/>
+<path d="M142.506 80.5553C142.506 72.1837 149.682 66.204 159.249 66.204C168.817 66.204 175.992 72.1837 175.992 80.5553Z"/>
+<path d="M155.662 87.731C140.115 82.9472 124.568 85.3391 115 92.5148V128.393C124.568 121.217 140.115 120.022 155.662 127.197Z"/>
+<path d="M162.838 87.731C178.385 82.9472 193.932 85.3391 203.5 92.5148V128.393C193.932 121.217 178.385 120.022 162.838 127.197Z"/>
+<path d="M132.939 130.785C141.311 127.197 150.879 129.589 159.25 135.569C167.622 129.589 177.189 127.197 185.561 130.785C181.973 143.94 171.21 151.116 159.25 152.312C147.291 151.116 136.527 143.94 132.939 130.785Z"/>
+</g><text x="320" y="230" fill="#F8F8F1" font-family="Inter,Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="2">BOOKREADER</text>
+<text x="100" y="510" fill="#F4F6F8" font-family="Inter" font-size="112" font-weight="750">Твоя книга.</text>
+<text x="100" y="640" fill="#3498F5" font-family="Inter" font-size="112" font-weight="750">Твой голос.</text>
+<text x="105" y="745" fill="#9AA4B2" font-family="Inter" font-size="34">Читай текст или слушай озвучивание —</text>
+<text x="105" y="795" fill="#9AA4B2" font-family="Inter" font-size="34">переключайся в удобный момент.</text>
+<rect x="100" y="930" width="670" height="220" rx="28" fill="#171A21" stroke="#2B3542" stroke-width="2"/>
+<g font-family="Inter" font-size="25" font-weight="600"><text x="145" y="1010" fill="#3498F5">01</text><text x="235" y="1010" fill="#F4F6F8">Добавь книгу</text><text x="145" y="1075" fill="#3498F5">02</text><text x="235" y="1075" fill="#F4F6F8">Выбери чтение или озвучку</text><text x="145" y="1140" fill="#3498F5">03</text><text x="235" y="1140" fill="#F4F6F8">Продолжай в своём темпе</text></g>
+<rect x="900" y="900" width="440" height="850" rx="58" fill="#222A35" stroke="#667383" stroke-width="5"/>
+<rect x="930" y="955" width="380" height="735" rx="32" fill="#0F1115"/>
+<text x="970" y="1035" fill="#9AA4B2" font-family="Inter" font-size="23" font-weight="700">МОЯ БИБЛИОТЕКА</text>
+<rect x="970" y="1090" width="130" height="190" rx="12" fill="#385A78"/><rect x="1120" y="1090" width="130" height="190" rx="12" fill="#586C7F"/>
+<text x="970" y="1330" fill="#F4F6F8" font-family="Inter" font-size="23">Текущая книга</text><rect x="970" y="1370" width="300" height="12" rx="6" fill="#33404E"/><rect x="970" y="1370" width="190" height="12" rx="6" fill="#3498F5"/>
+<rect x="970" y="1450" width="300" height="90" rx="24" fill="#3498F5"/><text x="1120" y="1507" fill="#F4F6F8" font-family="Inter" font-size="23" text-anchor="middle" font-weight="700">СЛУШАТЬ</text>
+<text x="100" y="1900" fill="#9AA4B2" font-family="Inter" font-size="23" font-weight="650" letter-spacing="2">BOOKREADER  /  ЧИТАТЬ • СЛУШАТЬ</text></svg>

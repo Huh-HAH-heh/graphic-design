@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="1800" viewBox="0 0 550 1800">
+<rect width="550" height="1800" rx="24" fill="#0F1115"/><rect x="18" y="18" width="514" height="1764" rx="18" fill="none" stroke="#35404C" stroke-width="3"/>
+<g transform="translate(110 120) scale(1.0410094637223974)" fill="#F8F8F1" stroke="#F8F8F1">
+<path d="M148.487 70.9878C144.899 62.6161 137.723 59.0282 129.352 60.2242M170.014 70.9878C173.602 62.6161 180.777 59.0282 189.149 60.2242" fill="none" stroke-width="11" stroke-linecap="round"/>
+<path d="M142.506 80.5553C142.506 72.1837 149.682 66.204 159.249 66.204C168.817 66.204 175.992 72.1837 175.992 80.5553Z"/>
+<path d="M155.662 87.731C140.115 82.9472 124.568 85.3391 115 92.5148V128.393C124.568 121.217 140.115 120.022 155.662 127.197Z"/>
+<path d="M162.838 87.731C178.385 82.9472 193.932 85.3391 203.5 92.5148V128.393C193.932 121.217 178.385 120.022 162.838 127.197Z"/>
+<path d="M132.939 130.785C141.311 127.197 150.879 129.589 159.25 135.569C167.622 129.589 177.189 127.197 185.561 130.785C181.973 143.94 171.21 151.116 159.25 152.312C147.291 151.116 136.527 143.94 132.939 130.785Z"/>
+</g><text x="275" y="650" fill="#F8F8F1" font-family="Inter" font-size="42" font-weight="750" text-anchor="middle" letter-spacing="2">BOOKREADER</text>
+<path d="M110 780C165 730 220 730 275 780S385 830 440 780" fill="none" stroke="#3498F5" stroke-width="9" stroke-linecap="round"/>
+<text x="275" y="1030" fill="#F4F6F8" font-family="Inter" font-size="53" font-weight="700" text-anchor="middle">История</text><text x="275" y="1100" fill="#3498F5" font-family="Inter" font-size="53" font-weight="700" text-anchor="middle">продолжается.</text>
+<text x="275" y="1270" fill="#9AA4B2" font-family="Inter" font-size="22" font-weight="650" text-anchor="middle" letter-spacing="2">ЧИТАЙ  /  СЛУШАЙ</text><path d="M110 1430H440" stroke="#35404C" stroke-width="2"/><text x="275" y="1510" fill="#F4F6F8" font-family="Inter" font-size="28" text-anchor="middle">В своём ритме.</text></svg>
