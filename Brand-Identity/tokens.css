@@ -1,0 +1,15 @@
+:root {
+  --br-background: #0F1115;
+  --br-surface: #171A21;
+  --br-surface-raised: #202631;
+  --br-accent: #3498F5;
+  --br-text-primary: #F4F6F8;
+  --br-text-secondary: #9AA4B2;
+  --br-paper: #F8F8F1;
+  --br-ink: #111318;
+  --br-font-primary: "Inter", sans-serif;
+  --br-font-editorial: "Noto Serif", serif;
+  --br-grid-unit: 8px;
+  --br-radius-card: 12px;
+  --br-radius-panel: 24px;
+}
