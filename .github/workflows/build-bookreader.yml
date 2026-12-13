@@ -31,14 +31,19 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Brand-Identity/SVG/13_*.svg Brand-Identity/SVG/14_*.svg Brand-Identity/SVG/15_*.svg
+          git add Brand-Identity/SVG/16_*.svg Brand-Identity/SVG/17_*.svg Brand-Identity/SVG/18_*.svg Brand-Identity/SVG/19_*.svg
           git add Brand-Identity/PNG/*.png
           git add Brand-Identity/BookReader_Фирменный_стиль.pdf
           git add Brand-Identity/BookReader_ПЗ20_Носители.pdf
           git add Brand-Identity/BookReader_ПЗ20_Обоснование_и_вывод.docx
           git add Brand-Identity/BookReader_ПЗ20_Носители_Пакет.zip
+          git add Brand-Identity/BookReader_ПЗ21_Веб_стиль.pdf
+          git add Brand-Identity/BookReader_ПЗ21_Обоснование_и_вывод.docx
+          git add Brand-Identity/BookReader_ПЗ21_Веб_стиль_Исходники.zip
           if git diff --cached --quiet; then
             echo "No generated changes to commit."
             exit 0
           fi
-          git commit -m "Build BookReader PZ20 deliverables [skip ci]"
+          git commit -m "Build BookReader PZ21 web deliverables [skip ci]"
           git push
