@@ -1,49 +1,41 @@
-name: Build BookReader deliverables
-
+name: Build BookReader practical works
 on:
   push:
     branches: [main]
     paths:
-      - "Brand-Identity/**"
+      - "ПЗ13_Техническое_задание/**"
+      - "ПЗ14_Логотип/**"
+      - "ПЗ15_Фирменный_стиль/**"
+      - "ПЗ16_Носители/**"
+      - "ПЗ17_Веб_стиль/**"
+      - "ПЗ18_Брендбук/**"
+      - "Общие_ресурсы/**"
+      - "tools/bookreader/**"
+      - "BUILD_BOOKREADER.bat"
       - ".github/workflows/build-bookreader.yml"
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: python -m pip install -r requirements.txt
-        working-directory: Brand-Identity
-      - name: Render SVGs, assemble PDFs, create DOCX and ZIP
-        run: python build.py
-        working-directory: Brand-Identity
-      - name: Commit generated deliverables
+        run: python -m pip install -r tools/bookreader/requirements.txt
+      - name: Build PDFs, PNGs and source archives
+        run: python tools/bookreader/build.py
+      - name: Commit generated outputs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Brand-Identity/SVG/13_*.svg Brand-Identity/SVG/14_*.svg Brand-Identity/SVG/15_*.svg
-          git add Brand-Identity/SVG/16_*.svg Brand-Identity/SVG/17_*.svg Brand-Identity/SVG/18_*.svg Brand-Identity/SVG/19_*.svg
-          git add Brand-Identity/PNG/*.png
-          git add Brand-Identity/BookReader_Фирменный_стиль.pdf
-          git add Brand-Identity/BookReader_ПЗ20_Носители.pdf
-          git add Brand-Identity/BookReader_ПЗ20_Обоснование_и_вывод.docx
-          git add Brand-Identity/BookReader_ПЗ20_Носители_Пакет.zip
-          git add Brand-Identity/BookReader_ПЗ21_Веб_стиль.pdf
-          git add Brand-Identity/BookReader_ПЗ21_Обоснование_и_вывод.docx
-          git add Brand-Identity/BookReader_ПЗ21_Веб_стиль_Исходники.zip
+          git add -A
           if git diff --cached --quiet; then
-            echo "No generated changes to commit."
+            echo "No generated changes."
             exit 0
           fi
-          git commit -m "Build BookReader PZ21 web deliverables [skip ci]"
+          git commit -m "Build sorted BookReader assignment deliverables [skip ci]"
           git push
