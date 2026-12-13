@@ -28,7 +28,9 @@
 
 ## Сборка PDF и PNG
 
-Открой PowerShell в папке `Brand-Identity` и выполни:
+**Windows:** дважды щёлкни по `BUILD_PDF.bat`. Скрипт проверит Python 3, создаст локальное окружение `.venv`, установит зависимости, запустит сборку PDF и PNG, затем откроет папку с результатами.
+
+**Вручную:** открой PowerShell в этой папке и выполни:
 
 ```powershell
 py -m pip install -r requirements.txt
