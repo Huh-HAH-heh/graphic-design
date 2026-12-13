@@ -2,7 +2,7 @@
 <rect width="1920" height="1080" fill="#0F1115"/>
 <circle cx="1540" cy="250" r="290" fill="#171A21"/>
 <text x="88" y="70" fill="#3498F5" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="750" letter-spacing="2.4">BOOKREADER / БРЕНДБУК</text>
-<text x="1832" y="70" fill="#9AA4B2" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="650" text-anchor="end">21 / 21</text>
+<text x="1832" y="70" fill="#9AA4B2" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="650" text-anchor="end">22 / 22</text>
 <path d="M88 108H1832" stroke="#34404D" stroke-width="2"/>
 <text x="88" y="190" fill="#F4F6F8" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="800">Итог</text>
 <text x="88" y="236" fill="#9AA4B2" font-family="Inter,Arial,sans-serif" font-size="23">Единая система для разных сценариев.</text>

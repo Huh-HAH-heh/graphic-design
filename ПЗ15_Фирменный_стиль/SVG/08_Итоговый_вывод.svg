@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect x="0" y="0" width="1920" height="1080" fill="#0F1115"/>
+<circle cx="1600" cy="250" r="280" fill="#171A21"/>
+<text x="88" y="70" fill="#3498F5" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="750" letter-spacing="2.6">07 / ИТОГОВЫЙ ВЫВОД</text>
+<text x="1832" y="70" fill="#9AA4B2" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="650" text-anchor="end" letter-spacing="1.6">08 / 08</text>
+<text x="88" y="157" fill="#F4F6F8" font-family="Inter, Arial, sans-serif" font-size="55" font-weight="750">Целостная система вокруг содержания.</text>
+<text x="92" y="207" fill="#9AA4B2" font-family="Inter, Arial, sans-serif" font-size="22">Итог разработки фирменного стиля BookReader.</text>
+<rect x="88" y="255" width="1120" height="650" rx="28" fill="#F8F8F1" stroke="#C7C9C1" stroke-width="2"/>
+<text x="142" y="330" fill="#1769AA" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.8">ИТОГ ПО РЕЗУЛЬТАТАМ РАБОТЫ</text>
+<text x="142" y="405" fill="#111318" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="500">
+<tspan x="142" dy="0">Фирменный стиль BookReader строится вокруг одной библиотеки</tspan>
+<tspan x="142" dy="42">для чтения и прослушивания. Основой стали знак книги со</tspan>
+<tspan x="142" dy="42">звуковыми дугами, ограниченная палитра и два шрифта с разными</tspan>
+<tspan x="142" dy="42">задачами. Inter отвечает за интерфейс, Noto Serif — за короткие</tspan>
+<tspan x="142" dy="42">книжные и редакционные акценты. Паттерн, иконки и стиль</tspan>
+<tspan x="142" dy="42">изображений развивают мотивы знака и не отвлекают от содержания.</tspan>
+<tspan x="142" dy="42">Сложнее всего было сохранить спокойную подачу и ясную иерархию</tspan>
+<tspan x="142" dy="42">на разных носителях и светлых и тёмных поверхностях. В итоге</tspan>
+<tspan x="142" dy="42">сформирована целостная система для цифровых и печатных</tspan>
+<tspan x="142" dy="42">коммуникаций бренда.</tspan>
+</text>
+<rect x="1240" y="255" width="592" height="650" rx="28" fill="#171A21" stroke="#354253" stroke-width="2"/>
+<text x="1290" y="330" fill="#3498F5" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.8">КЛЮЧЕВЫЕ РЕШЕНИЯ</text>
+<text x="1290" y="415" fill="#F4F6F8" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="800">Знак</text>
+<text x="1290" y="453" fill="#9AA4B2" font-family="Inter, Arial, sans-serif" font-size="19">Книга и звуковые дуги.</text>
+<path d="M1290 485H1782" stroke="#354253" stroke-width="2"/>
+<text x="1290" y="555" fill="#F4F6F8" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="800">Цвет</text>
+<text x="1290" y="593" fill="#9AA4B2" font-family="Inter, Arial, sans-serif" font-size="19">Тёмная основа и синий акцент.</text>
+<path d="M1290 625H1782" stroke="#354253" stroke-width="2"/>
+<text x="1290" y="695" fill="#F4F6F8" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="800">Типографика</text>
+<text x="1290" y="733" fill="#9AA4B2" font-family="Inter, Arial, sans-serif" font-size="19">Inter и Noto Serif по ролям.</text>
+<path d="M1290 765H1782" stroke="#354253" stroke-width="2"/>
+<text x="1290" y="835" fill="#F4F6F8" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="800">Графика</text>
+<text x="1290" y="873" fill="#9AA4B2" font-family="Inter, Arial, sans-serif" font-size="19">Повторяет мотивы логотипа.</text>
+<path d="M88 1000L1832 1000" fill="none" stroke="#303945" stroke-width="1.5"/>
+<text x="88" y="1040" fill="#9AA4B2" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="650" letter-spacing="1.8">BOOKREADER / VISUAL IDENTITY</text>
+<text x="1832" y="1040" fill="#9AA4B2" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end" letter-spacing="1.6">CONCLUSION</text>
+</svg>
