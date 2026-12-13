@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#0F1115"/>
+<circle cx="1540" cy="250" r="290" fill="#171A21"/>
+<text x="88" y="70" fill="#3498F5" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="750" letter-spacing="2.4">BOOKREADER / БРЕНДБУК</text>
+<text x="1832" y="70" fill="#9AA4B2" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="650" text-anchor="end">21 / 21</text>
+<path d="M88 108H1832" stroke="#34404D" stroke-width="2"/>
+<text x="88" y="190" fill="#F4F6F8" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="800">Итог</text>
+<text x="88" y="236" fill="#9AA4B2" font-family="Inter,Arial,sans-serif" font-size="23">Единая система для разных сценариев.</text>
+<rect x="88" y="290" width="1160" height="565" rx="28" fill="#171A21" stroke="#354253" stroke-width="2"/>
+<text x="142" y="360" fill="#3498F5" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="2">ВЫВОД ПО ПРОЕКТУ</text>
+<text x="142" y="425" fill="#F4F6F8" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="500">
+<tspan x="142" dy="0">Брендбук объединяет продуктовую идею BookReader и правила её визуального</tspan>
+<tspan x="142" dy="49">представления. Основой системы стал знак раскрытой книги со звуковыми</tspan>
+<tspan x="142" dy="49">дугами, связывающий чтение и аудио. Палитра, сочетание Inter и Noto Serif,</tspan>
+<tspan x="142" dy="49">единая графика и спокойный стиль изображений поддерживают читаемость</tspan>
+<tspan x="142" dy="49">и узнаваемость. На наружных, печатных и цифровых носителях композиция</tspan>
+<tspan x="142" dy="49">адаптируется к формату, сохраняя общие визуальные принципы. Наиболее</tspan>
+<tspan x="142" dy="49">сложной задачей было сохранить ясную иерархию при разной ориентации и</tspan>
+<tspan x="142" dy="49">дистанции восприятия; для светлых фонов предусмотрен контрастный синий.</tspan>
+<tspan x="142" dy="49">В результате получена целостная визуальная концепция для дальнейшего</tspan>
+<tspan x="142" dy="49">развития BookReader.</tspan>
+</text>
+<rect x="1290" y="290" width="542" height="565" rx="28" fill="#F8F8F1"/>
+<text x="1340" y="365" fill="#1769AA" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="1.8">КЛЮЧЕВЫЕ РЕЗУЛЬТАТЫ</text>
+<text x="1340" y="450" fill="#111318" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="800">Читаемо</text>
+<text x="1340" y="485" fill="#4A5562" font-family="Inter,Arial,sans-serif" font-size="18">Контраст и ясная иерархия.</text>
+<path d="M1340 515H1780" stroke="#C7C9C5" stroke-width="2"/>
+<text x="1340" y="590" fill="#111318" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="800">Узнаваемо</text>
+<text x="1340" y="625" fill="#4A5562" font-family="Inter,Arial,sans-serif" font-size="18">Единые знак, цвет и графика.</text>
+<path d="M1340 655H1780" stroke="#C7C9C5" stroke-width="2"/>
+<text x="1340" y="730" fill="#111318" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="800">Адаптивно</text>
+<text x="1340" y="765" fill="#4A5562" font-family="Inter,Arial,sans-serif" font-size="18">Правила работают на разных форматах.</text>
+<path d="M88 910H1832" stroke="#34404D" stroke-width="2"/>
+<text x="88" y="960" fill="#9AA4B2" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">BOOKREADER / VISUAL SYSTEM</text>
+<text x="1832" y="960" fill="#9AA4B2" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="end" letter-spacing="1.5">CONCLUSION</text>
+</svg>
