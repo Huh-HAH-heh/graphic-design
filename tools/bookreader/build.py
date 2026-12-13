@@ -27,7 +27,7 @@ def build_work(folder_name, numbers, pdf_rel, zip_rel, temp_root, full_writer):
         source=svg.read_bytes()
         png_dir_path=png_dir/(svg.stem+".png")
         page_pdf=temp_root/(svg.stem+".pdf")
-        cairosvg.svg2png(bytestring=source,write_to=str(png_dir_path),output_width=1920,output_height=1080)
+        cairosvg.svg2png(bytestring=source,write_to=str(png_dir_path))  # Preserve each SVG native dimensions (desktop, post, story).
         cairosvg.svg2pdf(bytestring=source,write_to=str(page_pdf),output_width=960,output_height=540)
         writer.append(str(page_pdf))
         full_writer.append(str(page_pdf))
