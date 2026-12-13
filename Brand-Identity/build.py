@@ -9,6 +9,7 @@ from pypdf import PdfWriter
 ROOT = Path(__file__).resolve().parent
 SVG_DIR = ROOT / "SVG"
 PNG_DIR = ROOT / "PNG"
+PNG_DIR.mkdir(parents=True, exist_ok=True)
 FULL_PDF = ROOT / "BookReader_Фирменный_стиль.pdf"
 PZ20_PDF = ROOT / "BookReader_ПЗ20_Носители.pdf"
 PACKAGE = ROOT / "BookReader_ПЗ20_Носители_Пакет.zip"
